@@ -31,20 +31,29 @@
 
 "𝑰 𝒍𝒐𝒔𝒕 𝒎𝒚 𝒔𝒉𝒐𝒆..."
        <img src="https://github.com/youryummyyummymetalhead/biscuits/blob/d213acd82167190c3bffd137d30e9f0ba1e67cee/0f79430cd49fa4c35c8cf1367f0e19a7.jpg" width="90%" />
-   
+  </div> 
 
 ᴍʏ ᴛᴏᴘ 𝟣𝟢 ꜰᴀᴠᴏᴜʀɪᴛᴇ ꜱᴏɴɢꜱ :
 𝟣. ᴇᴀᴛ ʏᴏᴜ ᴀʟɪᴠᴇ-ʟɪᴍᴘ ʙɪᴢᴋɪᴛ
+
 𝟤. ʙʏ ᴍʏꜱᴇʟꜰ-ʟɪɴᴋɪɴ ᴘᴀʀᴋ
+
 𝟥. ɪᴛ'ʟʟ ʙᴇ ᴏᴋ-ʟɪᴍᴘ ʙɪᴢᴋɪᴛ
+
 𝟦. ɪ ᴀᴍ ᴍᴀᴄʜɪɴᴇ-ᴛʜʀᴇᴇ ᴅᴀʏꜱ ɢʀᴀᴄᴇ
+
 𝟧. ʜᴀʀᴅᴡɪʀᴇᴅ-ᴍᴇᴛᴀʟʟɪᴄᴀ
+
 𝟨. ᴄᴀɴ'ᴛ ᴄᴏᴍᴇ ᴅᴏᴡɴ-ᴛʜᴇ ᴊɪɴꜱ
+
 𝟩. ꜰᴏʀᴇᴠᴇʀ-ꜱɴᴏᴛ,ꜰʀᴇᴅ ᴅᴜʀꜱᴛ
+
 𝟪. ʙʀᴇᴇᴅ-ɴɪʀᴠᴀɴᴀ
+
 𝟫. ᴛᴀᴋᴇ ɪᴛ ʙᴀᴄᴋ-ꜱɴᴏᴛ,ᴊᴏɴᴀᴛʜᴀɴ ᴅᴀᴠɪꜱ
+
 𝟣𝟢. ᴀ ᴄᴇʀᴛᴀɪɴ ꜱʜᴀᴅᴇ ᴏꜰ ɢʀᴇᴇɴ-ɪɴᴄᴜʙᴜꜱ
- </div>
+
  
 <!--
 **youryummyyummymetalhead/youryummyyummymetalhead** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
