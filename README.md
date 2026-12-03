@@ -54,8 +54,9 @@
 𝟫. ᴛᴀᴋᴇ ɪᴛ ʙᴀᴄᴋ-ꜱɴᴏᴛ,ᴊᴏɴᴀᴛʜᴀɴ ᴅᴀᴠɪꜱ
 
 𝟣𝟢. ᴀ ᴄᴇʀᴛᴀɪɴ ꜱʜᴀᴅᴇ ᴏꜰ ɢʀᴇᴇɴ-ɪɴᴄᴜʙᴜꜱ
-
- 
+<div align="center">
+<img src="https://github.com/youryummyyummymetalhead/biscuits/blob/d213acd82167190c3bffd137d30e9f0ba1e67cee/fc33b2ee1e9c02ef789b7703ba26919d.jpg" width="60%" />
+ </div>
 <!--
 **youryummyyummymetalhead/youryummyyummymetalhead** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
