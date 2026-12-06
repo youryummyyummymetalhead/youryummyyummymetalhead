@@ -12,6 +12,7 @@
 
 <img src="https://github.com/youryummyyummymetalhead/biscuits/blob/74d6f5163f2c7c948771355c7e57b8d05ef5c849/438d8734419f88c2f928fc58169e2193.jpg" width="70%" />
  
+ɪᴛ ᴡᴏᴜʟᴅ ʙᴇ ɢʀᴇᴀᴛ  ɪꜰ ᴜ ꜱᴜᴘᴘᴏʀᴛᴇᴅ ᴍᴇ ᴏɴ ᴍʏ ᴘɪɴᴛᴇʀᴇꜱᴛ!ɪ ᴡᴏᴜʟᴅ ʀᴇᴀʟʟʏ ᴀᴘᴘʀᴇᴄɪᴀᴛᴇ ɪᴛ ᴅᴜᴅᴇ! 
   <img src="https://github.com/youryummyyummymetalhead/biscuits/blob/ee7f24325aabd3919592f5029e696e9da176c32e/Ba%C5%9Fl%C4%B1ks%C4%B1z53_20261206211817.png" width="20%" />
     <img src="https://github.com/youryummyyummymetalhead/biscuits/blob/8c076f9992eb7729c2fc642f5cb7f466e3283cd8/Ba%C5%9Fl%C4%B1ks%C4%B1z53_20261206211836.png" width="20%" />
       <img src="https://github.com/youryummyyummymetalhead/biscuits/blob/db95aab0e8234a17f4301128287355f3dabb3870/c31ea4d3359a4da8fabd8a5d561671b9.jpg" width="20%" />
