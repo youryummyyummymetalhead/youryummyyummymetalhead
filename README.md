@@ -16,11 +16,11 @@
 <img src="https://github.com/youryummyyummymetalhead/biscuits/blob/30fff02f24e143d9fa7c753cbdeb363d6a2c8e2b/c50d661edb446a049721b01fd82b0388.gif" width="50%" />
 </div>
 
-$$\color{#0969da}{\textsf{●ɪ'ᴍ  ᴀʀᴏᴀᴄᴇ}}$$●ɪ'ᴍ  ᴀʀᴏᴀᴄᴇ
+$$\color{#093334}{\textsf{●ɪ'ᴍ  ᴀʀᴏᴀᴄᴇ}}$$
   
- $$\color{#0969da}{\textsf{●ᴍʏ ᴘʀᴏɴᴏᴜɴꜱ ᴀʀᴇ ꜱʜᴇ/ʜᴇʀ}}$$●ᴍʏ ᴘʀᴏɴᴏᴜɴꜱ ᴀʀᴇ ꜱʜᴇ/ʜᴇʀ
+ $$\color{#093334}{\textsf{●ᴍʏ ᴘʀᴏɴᴏᴜɴꜱ ᴀʀᴇ ꜱʜᴇ/ʜᴇʀ}}$$
 
- $$\color{#0969da}{\textsf{●ɪ'ᴍ ᴇɴꜰᴘ}}$$●ɪ'ᴍ ᴇɴꜰᴘ
+ $$\color{#093334}{\textsf{●ɪ'ᴍ ᴇɴꜰᴘ}}$$
 <div align="center">
  
   <img src="https://github.com/youryummyyummymetalhead/biscuits/blob/b5a62fa125aff96057353748deb76658f37d1b4c/d49bb1b75758d298d2e80a91d475fcf5.gif" width="50%" />
