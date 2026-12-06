@@ -13,9 +13,9 @@
 <img src="https://github.com/youryummyyummymetalhead/biscuits/blob/74d6f5163f2c7c948771355c7e57b8d05ef5c849/438d8734419f88c2f928fc58169e2193.jpg" width="70%" />
  
   <img src="https://github.com/youryummyyummymetalhead/biscuits/blob/ee7f24325aabd3919592f5029e696e9da176c32e/Ba%C5%9Fl%C4%B1ks%C4%B1z53_20261206211817.png" width="20%" />
-    <img src="https://github.com/youryummyyummymetalhead/biscuits/blob/8c076f9992eb7729c2fc642f5cb7f466e3283cd8/Ba%C5%9Fl%C4%B1ks%C4%B1z53_20261206211836.png" width="25%" />
-      <img src="https://github.com/youryummyyummymetalhead/biscuits/blob/db95aab0e8234a17f4301128287355f3dabb3870/c31ea4d3359a4da8fabd8a5d561671b9.jpg" width="25%" />
-        <img src="https://github.com/youryummyyummymetalhead/biscuits/blob/db95aab0e8234a17f4301128287355f3dabb3870/Ba%C5%9Fl%C4%B1ks%C4%B1z53_20261206211759.png" width="25%" />
+    <img src="https://github.com/youryummyyummymetalhead/biscuits/blob/8c076f9992eb7729c2fc642f5cb7f466e3283cd8/Ba%C5%9Fl%C4%B1ks%C4%B1z53_20261206211836.png" width="20%" />
+      <img src="https://github.com/youryummyyummymetalhead/biscuits/blob/db95aab0e8234a17f4301128287355f3dabb3870/c31ea4d3359a4da8fabd8a5d561671b9.jpg" width="20%" />
+        <img src="https://github.com/youryummyyummymetalhead/biscuits/blob/db95aab0e8234a17f4301128287355f3dabb3870/Ba%C5%9Fl%C4%B1ks%C4%B1z53_20261206211759.png" width="20%" />
 <img src="https://github.com/youryummyyummymetalhead/biscuits/blob/74d6f5163f2c7c948771355c7e57b8d05ef5c849/26275b01a82cd105e7fb88ecb20251d5.jpg" width="40%" /> 
 <img src="https://github.com/youryummyyummymetalhead/biscuits/blob/30fff02f24e143d9fa7c753cbdeb363d6a2c8e2b/c50d661edb446a049721b01fd82b0388.gif" width="50%" />
 </div>
