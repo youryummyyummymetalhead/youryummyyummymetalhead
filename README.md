@@ -33,7 +33,7 @@ $$\color{#3a936c}{\textsf{●ɪ'ᴍ  ᴀʀᴏᴀᴄᴇ}}$$
        <img src="https://github.com/youryummyyummymetalhead/biscuits/blob/d213acd82167190c3bffd137d30e9f0ba1e67cee/0f79430cd49fa4c35c8cf1367f0e19a7.jpg" width="90%" />
   </div> 
 
-  $$\color{#0969da}{\textsf{ᴍʏ ᴛᴏᴘ 𝟣𝟢 ꜰᴀᴠᴏᴜʀɪᴛᴇ ꜱᴏɴɢꜱ :}}$$
+  $$\color{#3a936c}{\textsf{ᴍʏ ᴛᴏᴘ 𝟣𝟢 ꜰᴀᴠᴏᴜʀɪᴛᴇ ꜱᴏɴɢꜱ :}}$$
 
 𝟣. ᴇᴀᴛ ʏᴏᴜ ᴀʟɪᴠᴇ-ʟɪᴍᴘ ʙɪᴢᴋɪᴛ
 
